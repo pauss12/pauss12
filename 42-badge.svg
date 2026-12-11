@@ -13,12 +13,12 @@
 <text x="160" y="52" class="name">Paula Méndez Sagi Vela</text>
 <text x="160" y="72" class="sub">pmendez- · Madrid</text>
 <text x="502" y="30" class="logo" text-anchor="end">42</text>
-<text x="160" y="100" class="level">Level 8.72 <tspan fill="#8b949e">Cadet</tspan></text>
-<text x="490" y="100" class="sub" text-anchor="end">72%</text>
+<text x="160" y="100" class="level">Level 11.52 <tspan fill="#8b949e">Transcender</tspan></text>
+<text x="490" y="100" class="sub" text-anchor="end">52%</text>
 <rect x="160" y="108" width="330" height="8" rx="4" fill="#21262d"/>
-<rect x="160" y="108" width="237" height="8" rx="4" fill="#2dd4bf"/>
-<text x="160" y="140" class="small"><tspan fill="#2dd4bf">✔</tspan> Inception<tspan fill="#8b949e"> 100</tspan></text>
-<text x="160" y="157" class="small"><tspan fill="#2dd4bf">✔</tspan> webserv<tspan fill="#8b949e"> 100</tspan></text>
-<text x="160" y="174" class="small"><tspan fill="#2dd4bf">✔</tspan> CPP Module 09<tspan fill="#8b949e"> 100</tspan></text>
-<text x="502" y="178" class="date" text-anchor="end">updated 2026-11-09</text>
+<rect x="160" y="108" width="171" height="8" rx="4" fill="#2dd4bf"/>
+<text x="160" y="140" class="small"><tspan fill="#2dd4bf">✔</tspan> ft_transcendence<tspan fill="#8b949e"> 125</tspan></text>
+<text x="160" y="157" class="small"><tspan fill="#2dd4bf">✔</tspan> ft_resume<tspan fill="#8b949e"> 125</tspan></text>
+<text x="160" y="174" class="small"><tspan fill="#2dd4bf">✔</tspan> Exam Rank 06<tspan fill="#8b949e"> 100</tspan></text>
+<text x="502" y="178" class="date" text-anchor="end">updated 2026-12-11</text>
 </svg>
