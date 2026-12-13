@@ -3,37 +3,37 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2dd4bf&height=200&section=header&text=Paula%20M%C3%A9ndez&fontSize=56&fontColor=e6edf3&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Cybersecurity%20%C2%B7%2042%20Telef%C3%B3nica&descSize=18&descAlignY=58" alt="Paula Méndez" width="100%" />
 
 <a href="https://github.com/pauss12">
-  <img src="./assets/typing-v2.svg" alt="Ingeniera de Software · Ciberseguridad · 42 Telefónica" />
+  <img src="./assets/typing-en.svg" alt="Software Engineer · Cybersecurity · 42 Telefónica" />
 </a>
 
 <p>
   <a href="https://www.linkedin.com/in/paula-m%C3%A9ndez-148051244/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:paulamendezsv@gmail.com"><img src="https://img.shields.io/badge/Email-2dd4bf?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" /></a>
   <a href="https://www.codewars.com/users/pauss12"><img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" alt="Codewars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=pauss12&style=for-the-badge&color=0d1117&label=VISITAS" alt="Visitas" />
+  <img src="https://komarev.com/ghpvc/?username=pauss12&style=for-the-badge&color=0d1117&label=VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-## 👩‍💻 Sobre mí
+## 👩‍💻 About me
 
-Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiante en **42 Telefónica**, donde aprendo programando proyectos reales desde cero, sin clases ni profesores, revisando código con otros estudiantes.
+I'm a **Software Engineer specialised in Cybersecurity** and a student at **42 Telefónica**, where I learn by building real projects from scratch, with no classes or teachers, reviewing code with other students.
 
-- 🔐 Me interesa la **ciberseguridad**, los **sistemas** y entender cómo funcionan las cosas por dentro.
-- 🛠️ He escrito en **C y C++** una shell, un servidor HTTP y un motor de raycasting, entre otros.
-- 🐳 Monto infraestructura con **Docker**, NGINX y redes Linux.
-- 🌱 Ahora mismo: terminando el *common core* de 42 y profundizando en seguridad ofensiva y defensiva.
-- 🤝 **Abierta a oportunidades** en desarrollo, sistemas o ciberseguridad. ¡Escríbeme!
+- 🔐 I'm into **cybersecurity**, **systems** and understanding how things work under the hood.
+- 🛠️ I've written a shell, an HTTP server and a raycasting engine in **C and C++**, among other things.
+- 🐳 I build infrastructure with **Docker**, NGINX and Linux networking.
+- 🌱 Common core completed at 42. Now digging deeper into offensive and defensive security.
+- 🤝 **Open to opportunities** in development, systems or cybersecurity. Get in touch!
 
 ---
 
-## 🧰 Tecnologías
+## 🧰 Tech stack
 
 <div align="center">
 
-**Lenguajes**
+**Languages**
 
 <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" />
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -44,7 +44,7 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
 
-**Herramientas e infraestructura**
+**Tools and infrastructure**
 
 <img src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 <img src="https://img.shields.io/badge/Bash-3E7B27?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
@@ -61,7 +61,7 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 
 ---
 
-## ⭐ Proyectos destacados
+## ⭐ Featured projects
 
 <div align="center">
 
@@ -72,24 +72,24 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 
 </div>
 
-| Proyecto | Qué es | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| 🚢 [**Battleship** (ft_transcendence)](https://github.com/pauss12/42_trascendence) | Hundir la flota online, en equipo de 4: 1v1 en tiempo real, rival con IA, 2FA y OAuth, monitorización y logs centralizados. | `Django` `TypeScript` `Docker` |
-| 🌐 [**Webserv**](https://github.com/pauss12/42_WEBSERVER) | Servidor HTTP/1.1 desde cero con I/O no bloqueante, CGI y ficheros de configuración estilo NGINX. | `C++98` `Sockets` `HTTP` |
-| 🐳 [**Inception**](https://github.com/pauss12/42_Inception) | Infraestructura con Docker Compose: NGINX con TLS, WordPress y MariaDB, cada uno en su propio contenedor. | `Docker` `NGINX` `TLS` |
-| 🐚 [**Minishell**](https://github.com/pauss12/Minishell) | Mi propia shell tipo bash: parser, pipes, redirecciones, heredoc, variables de entorno y señales. | `C` `Procesos` `Unix` |
-| 🎮 [**Cub3D**](https://github.com/pauss12/42_CUB3D) | Motor 3D por raycasting al estilo de los primeros shooters en primera persona. | `C` `MiniLibX` `Matemáticas` |
-| 🍝 [**Philosophers**](https://github.com/pauss12/42_PHILOSOPHERS) | El clásico problema de concurrencia resuelto con threads y mutex, sin data races ni deadlocks. | `C` `pthreads` |
-| 🧩 [**C++ Modules**](https://github.com/pauss12/42_CPP) | Recorrido completo por C++: POO, herencia, polimorfismo, excepciones, templates y STL. | `C++` |
-| 🌐 [**NetPractice**](https://github.com/pauss12/42_NetPractice) | Configuración de redes: direccionamiento IP, máscaras, subnetting y enrutamiento. | `Redes` `TCP/IP` |
-| 🔐 [**Piscine Cyber**](https://github.com/pauss12/42_PISCINE_DISCOVERY_CYBER) | Iniciación a la ciberseguridad en la piscina *Discovery* de 42. | `Shell` `Seguridad` |
+| 🚢 [**Battleship** (ft_transcendence)](https://github.com/pauss12/42_trascendence) | Online Battleship, built by a team of 4: real-time 1v1, AI opponent, 2FA and OAuth, monitoring and centralised logs. | `Django` `TypeScript` `Docker` |
+| 🌐 [**Webserv**](https://github.com/pauss12/42_WEBSERVER) | HTTP/1.1 server from scratch with non-blocking I/O, CGI and NGINX-style config files. | `C++98` `Sockets` `HTTP` |
+| 🐳 [**Inception**](https://github.com/pauss12/42_Inception) | Docker Compose infrastructure: NGINX with TLS, WordPress and MariaDB, each in its own container. | `Docker` `NGINX` `TLS` |
+| 🐚 [**Minishell**](https://github.com/pauss12/Minishell) | My own bash-like shell: parser, pipes, redirections, heredoc, environment variables and signals. | `C` `Processes` `Unix` |
+| 🎮 [**Cub3D**](https://github.com/pauss12/42_CUB3D) | 3D raycasting engine in the style of the first first-person shooters. | `C` `MiniLibX` `Maths` |
+| 🍝 [**Philosophers**](https://github.com/pauss12/42_PHILOSOPHERS) | The classic concurrency problem solved with threads and mutexes, with no data races or deadlocks. | `C` `pthreads` |
+| 🧩 [**C++ Modules**](https://github.com/pauss12/42_CPP) | A full tour of C++: OOP, inheritance, polymorphism, exceptions, templates and STL. | `C++` |
+| 🌐 [**NetPractice**](https://github.com/pauss12/42_NetPractice) | Network configuration: IP addressing, netmasks, subnetting and routing. | `Networking` `TCP/IP` |
+| 🔐 [**Piscine Cyber**](https://github.com/pauss12/42_PISCINE_DISCOVERY_CYBER) | Introduction to cybersecurity in the 42 *Discovery* piscine. | `Shell` `Security` |
 
 <details>
-<summary><b>📚 Todo el camino en 42</b></summary>
+<summary><b>📚 My whole 42 journey</b></summary>
 
 <br />
 
-| Círculo | Proyectos |
+| Circle | Projects |
 |---|---|
 | 0 | [Libft](https://github.com/pauss12/42_LIBFT) |
 | 1 | [ft_printf](https://github.com/pauss12/42_PRINTF) · [get_next_line](https://github.com/pauss12/42_GET_NEXT_LINE) |
@@ -98,49 +98,49 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 | 4 | [Cub3D](https://github.com/pauss12/42_CUB3D) · [NetPractice](https://github.com/pauss12/42_NetPractice) · [CPP Modules](https://github.com/pauss12/42_CPP) |
 | 5 | [Webserv](https://github.com/pauss12/42_WEBSERVER) · [Inception](https://github.com/pauss12/42_Inception) |
 | 6 | [ft_transcendence](https://github.com/pauss12/42_trascendence) |
-| Exámenes | [Rank 02](https://github.com/pauss12/42_EXAM_RANK_02) · [Rank 03](https://github.com/pauss12/42_EXAM_RANK_03) · [Rank 04](https://github.com/pauss12/EXAM_RANK04) |
-| Piscinas | [Piscina C](https://github.com/pauss12/42Telefonica) · [Discovery Cyber](https://github.com/pauss12/42_PISCINE_DISCOVERY_CYBER) |
+| Exams | [Rank 02](https://github.com/pauss12/42_EXAM_RANK_02) · [Rank 03](https://github.com/pauss12/42_EXAM_RANK_03) · [Rank 04](https://github.com/pauss12/EXAM_RANK04) |
+| Piscines | [C Piscine](https://github.com/pauss12/42Telefonica) · [Discovery Cyber](https://github.com/pauss12/42_PISCINE_DISCOVERY_CYBER) |
 
 </details>
 
 <details>
-<summary><b>🎓 Proyectos de la universidad y otros</b></summary>
+<summary><b>🎓 University and other projects</b></summary>
 
 <br />
 
-| Proyecto | Tema | Stack |
+| Project | Topic | Stack |
 |---|---|---|
-| [Android_Studio](https://github.com/pauss12/Android_Studio) · [Practica_Calculadora](https://github.com/pauss12/Practica_Calculadora) | Apps Android | `Kotlin` |
-| [Web_Servidor](https://github.com/pauss12/Web_Servidor) | Desarrollo web en servidor | `JavaScript` `Node.js` |
-| [Utad_Web](https://github.com/pauss12/Utad_Web) | Desarrollo web | `HTML` `CSS` |
-| [Practica_Sistemas_Distribuidos](https://github.com/pauss12/Practica_Sistemas_Distribuidos) | Sistemas distribuidos | `C++` |
-| [Practica1](https://github.com/pauss12/Practica1_SistemasOperativos) · [Practica2](https://github.com/pauss12/Practica2_SistemasOperativos) | Sistemas operativos | `C` |
-| [Paradigmas_Programacion](https://github.com/pauss12/Paradigmas_Programacion) | Paradigmas de programación | `Python` |
-| [Ejercicios-Algoritmos](https://github.com/pauss12/Ejercicios-Algoritmos) | Algoritmia | `C++` |
-| [Club_Deportivo](https://github.com/pauss12/Club_Deportivo) | Gestión de un club | `C` |
+| [Android_Studio](https://github.com/pauss12/Android_Studio) · [Practica_Calculadora](https://github.com/pauss12/Practica_Calculadora) | Android apps | `Kotlin` |
+| [Web_Servidor](https://github.com/pauss12/Web_Servidor) | Server-side web development | `JavaScript` `Node.js` |
+| [Utad_Web](https://github.com/pauss12/Utad_Web) | Web development | `HTML` `CSS` |
+| [Practica_Sistemas_Distribuidos](https://github.com/pauss12/Practica_Sistemas_Distribuidos) | Distributed systems | `C++` |
+| [Practica1](https://github.com/pauss12/Practica1_SistemasOperativos) · [Practica2](https://github.com/pauss12/Practica2_SistemasOperativos) | Operating systems | `C` |
+| [Paradigmas_Programacion](https://github.com/pauss12/Paradigmas_Programacion) | Programming paradigms | `Python` |
+| [Ejercicios-Algoritmos](https://github.com/pauss12/Ejercicios-Algoritmos) | Algorithms | `C++` |
+| [Club_Deportivo](https://github.com/pauss12/Club_Deportivo) | Sports club management | `C` |
 
 </details>
 
 ---
 
-## 🆕 Últimos proyectos
+## 🆕 Latest projects
 
-<sub>Esta lista se actualiza sola cada día con lo último que he subido.</sub>
+<sub>This list updates itself daily with my latest pushes.</sub>
 
 <!-- PROJECTS:START -->
-| Proyecto | Descripción | Lenguaje | Actualizado |
+| Project | Description | Language | Updated |
 |---|---|---|---|
-| [**42_GET_NEXT_LINE**](https://github.com/pauss12/42_GET_NEXT_LINE) | Lectura línea a línea de un file descriptor con buffer estático. | `C` | 2026-12-13 |
-| [**42_trascendence**](https://github.com/pauss12/42_trascendence) | Battleship online (ft_transcendence): 1v1 en tiempo real e IA, con Django, TypeScript y Docker. | `Python` | 2026-12-11 |
+| [**42_GET_NEXT_LINE**](https://github.com/pauss12/42_GET_NEXT_LINE) | Reading a file descriptor line by line with a static buffer. | `C` | 2026-12-13 |
+| [**42_trascendence**](https://github.com/pauss12/42_trascendence) | Online Battleship (ft_transcendence): real-time 1v1 and AI, with Django, TypeScript and Docker. | `Python` | 2026-12-11 |
 | [**42_ft_resume**](https://github.com/pauss12/42_ft_resume) | Building Your Resume to Answer a Job Offer | `—` | 2026-11-09 |
-| [**42_Inception**](https://github.com/pauss12/42_Inception) | Infraestructura con Docker Compose: NGINX + TLS, WordPress y MariaDB en contenedores propios. | `Shell` | 2026-11-06 |
-| [**42_WEBSERVER**](https://github.com/pauss12/42_WEBSERVER) | Servidor HTTP/1.1 en C++98 con I/O no bloqueante, CGI y configuración estilo NGINX. | `C++` | 2026-10-17 |
+| [**42_Inception**](https://github.com/pauss12/42_Inception) | Docker Compose infrastructure: NGINX + TLS, WordPress and MariaDB in their own containers. | `Shell` | 2026-11-06 |
+| [**42_WEBSERVER**](https://github.com/pauss12/42_WEBSERVER) | HTTP/1.1 server in C++98 with non-blocking I/O, CGI and NGINX-style configuration. | `C++` | 2026-10-17 |
 | [**42_CPP**](https://github.com/pauss12/42_CPP) | Todos los ejercicios que he ido realizando en la piscina CPP | `C++` | 2026-09-08 |
 <!-- PROJECTS:END -->
 
 ---
 
-## 📊 Estadísticas
+## 📊 Stats
 
 <div align="center">
 
@@ -149,7 +149,7 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 <br /><br />
 
 <img src="./assets/stats.svg" alt="GitHub stats" width="49%" />
-<img src="./assets/langs.svg" alt="Lenguajes más usados" width="49%" />
+<img src="./assets/langs.svg" alt="Most used languages" width="49%" />
 
 <img src="https://streak-stats.demolab.com?user=pauss12&background=0d1117&border=30363d&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&stroke=30363d" alt="GitHub streak" />
 
@@ -157,13 +157,13 @@ Soy **Ingeniera de Software con especialización en Ciberseguridad** y estudiant
 
 ---
 
-## 📫 Hablemos
+## 📫 Let's talk
 
 <div align="center">
 
-¿Tienes un proyecto, una oferta o simplemente quieres hablar de código o ciberseguridad?
+Got a project, a job offer, or just want to chat about code or cybersecurity?
 
-<a href="https://www.linkedin.com/in/paula-m%C3%A9ndez-148051244/"><img src="https://img.shields.io/badge/Conecta_en_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/paula-m%C3%A9ndez-148051244/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:paulamendezsv@gmail.com"><img src="https://img.shields.io/badge/paulamendezsv@gmail.com-2dd4bf?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,100:0d1117&height=110&section=footer" alt="" width="100%" />

@@ -20,11 +20,11 @@ FEATURED = ["42_trascendence", "42_WEBSERVER", "42_Inception", "Minishell"]
 # Nombre bonito y descripción para las tarjetas (si no, se usa la del repo).
 TITLES = {"42_trascendence": "Transcendence", "42_WEBSERVER": "Webserv", "42_CUB3D": "Cub3D", "42_Inception": "Inception"}
 DESCRIPTIONS = {
-    "42_trascendence": "Battleship online en equipo: 1v1 en tiempo real, rival con IA, 2FA, Django, TypeScript y Docker.",
-    "42_WEBSERVER": "Servidor HTTP/1.1 desde cero en C++98: I/O no bloqueante, CGI y configuración estilo NGINX.",
-    "42_Inception": "Infraestructura con Docker Compose: NGINX con TLS, WordPress y MariaDB en contenedores propios.",
-    "Minishell": "Shell propia tipo bash: parser, pipes, redirecciones, heredoc, variables de entorno y señales.",
-    "42_CUB3D": "Motor 3D por raycasting al estilo de los primeros shooters en primera persona, con MiniLibX.",
+    "42_trascendence": "Team-built online Battleship: real-time 1v1, AI opponent, 2FA, Django, TypeScript and Docker.",
+    "42_WEBSERVER": "HTTP/1.1 server from scratch in C++98: non-blocking I/O, CGI and NGINX-style configuration.",
+    "42_Inception": "Docker Compose infrastructure: NGINX with TLS, WordPress and MariaDB in their own containers.",
+    "Minishell": "A bash-like shell: parser, pipes, redirections, heredoc, environment variables and signals.",
+    "42_CUB3D": "3D raycasting engine in the style of the first first-person shooters, with MiniLibX.",
 }
 IGNORE_LANGS = {"Makefile"}
 # Repos que no cuentan para los lenguajes (p. ej. con librerías/venv subidos).
@@ -69,11 +69,11 @@ def card(w, h, body):
 
 def stats_card(repos, commits, langs):
     private = sum(1 for r in repos if r["private"])
-    rows = [("Repositorios" + (" (%d privados)" % private if private else ""), len(repos)),
+    rows = [("Repositories" + (" (%d private)" % private if private else ""), len(repos)),
             ("Commits", commits),
-            ("Estrellas", sum(r["stargazers_count"] for r in repos)),
-            ("Lenguajes", len(langs))]
-    body = ['<text x="25" y="38" class="title">Estadísticas de GitHub</text>']
+            ("Stars", sum(r["stargazers_count"] for r in repos)),
+            ("Languages", len(langs))]
+    body = ['<text x="25" y="38" class="title">GitHub stats</text>']
     for i, (label, value) in enumerate(rows):
         y = 75 + i * 28
         body.append('<circle cx="31" cy="%d" r="4" fill="%s"/>' % (y - 5, ACCENT))
@@ -86,7 +86,7 @@ def stats_card(repos, commits, langs):
 def langs_card(langs):
     total = sum(langs.values()) or 1
     top = sorted(langs.items(), key=lambda kv: kv[1], reverse=True)[:6]
-    body = ['<text x="25" y="38" class="title">Lenguajes más usados</text>',
+    body = ['<text x="25" y="38" class="title">Most used languages</text>',
             '<clipPath id="bar"><rect x="25" y="55" width="350" height="8" rx="4"/></clipPath>',
             '<g clip-path="url(#bar)"><rect x="25" y="55" width="350" height="8" fill="%s"/>' % BAR_BG]
     x = 25.0

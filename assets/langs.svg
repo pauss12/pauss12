@@ -8,7 +8,7 @@
   .small { font-size: 12px; fill: #8b949e; }
 </style>
 <rect x="0.5" y="0.5" width="399" height="184" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="25" y="38" class="title">Lenguajes más usados</text>
+<text x="25" y="38" class="title">Most used languages</text>
 <clipPath id="bar"><rect x="25" y="55" width="350" height="8" rx="4"/></clipPath>
 <g clip-path="url(#bar)"><rect x="25" y="55" width="350" height="8" fill="#21262d"/>
 <rect x="25.0" y="55" width="156.9" height="8" fill="#555555"/>

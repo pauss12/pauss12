@@ -20,24 +20,24 @@ SKIP = {USER, "descarga"}  # repos que no quieres que salgan
 
 # Descripción por defecto para repos que no tienen una en GitHub.
 FALLBACK = {
-    "42_trascendence": "Battleship online (ft_transcendence): 1v1 en tiempo real e IA, con Django, TypeScript y Docker.",
-    "42_Inception": "Infraestructura con Docker Compose: NGINX + TLS, WordPress y MariaDB en contenedores propios.",
-    "42_WEBSERVER": "Servidor HTTP/1.1 en C++98 con I/O no bloqueante, CGI y configuración estilo NGINX.",
-    "42_CPP": "Módulos de C++: POO, herencia, polimorfismo, templates y STL.",
-    "42_PHILOSOPHERS": "El problema de los filósofos con threads, mutex y sincronización.",
-    "42_NetPractice": "Ejercicios de redes: direccionamiento IP, subnetting y tablas de enrutamiento.",
-    "42_CUB3D": "Motor de raycasting 3D al estilo de los primeros shooters, en C con MiniLibX.",
-    "EXAM_RANK04": "Preparación del examen de rango 04 de 42.",
-    "Minishell": "Shell propia en C: parser, pipes, redirecciones, variables de entorno y señales.",
-    "42_PIPEX": "Reproducción de las pipes de la shell con fork, pipe y dup2.",
-    "42_PUSH_SWAP": "Ordenación con dos pilas y el mínimo número de operaciones.",
-    "42_SO_LONG": "Juego 2D en C con MiniLibX.",
-    "42_LIBFT": "Mi propia librería de C, base de todos los proyectos de 42.",
-    "42_PRINTF": "Reimplementación de printf con funciones variádicas.",
-    "42_GET_NEXT_LINE": "Lectura línea a línea de un file descriptor con buffer estático.",
-    "Android_Studio": "Apps Android en Kotlin.",
-    "Web_Servidor": "Desarrollo web en servidor con JavaScript y Node.js.",
-    "Utad_Web": "Proyecto web con HTML y CSS.",
+    "42_trascendence": "Online Battleship (ft_transcendence): real-time 1v1 and AI, with Django, TypeScript and Docker.",
+    "42_Inception": "Docker Compose infrastructure: NGINX + TLS, WordPress and MariaDB in their own containers.",
+    "42_WEBSERVER": "HTTP/1.1 server in C++98 with non-blocking I/O, CGI and NGINX-style configuration.",
+    "42_CPP": "C++ modules: OOP, inheritance, polymorphism, templates and STL.",
+    "42_PHILOSOPHERS": "The dining philosophers problem with threads, mutexes and synchronisation.",
+    "42_NetPractice": "Networking exercises: IP addressing, subnetting and routing tables.",
+    "42_CUB3D": "3D raycasting engine in the style of the first shooters, in C with MiniLibX.",
+    "EXAM_RANK04": "Preparation for the 42 rank 04 exam.",
+    "Minishell": "My own shell in C: parser, pipes, redirections, environment variables and signals.",
+    "42_PIPEX": "Recreation of shell pipes with fork, pipe and dup2.",
+    "42_PUSH_SWAP": "Sorting with two stacks and as few operations as possible.",
+    "42_SO_LONG": "2D game in C with MiniLibX.",
+    "42_LIBFT": "My own C library, the base of all my 42 projects.",
+    "42_PRINTF": "Reimplementation of printf with variadic functions.",
+    "42_GET_NEXT_LINE": "Reading a file descriptor line by line with a static buffer.",
+    "Android_Studio": "Android apps in Kotlin.",
+    "Web_Servidor": "Server-side web development with JavaScript and Node.js.",
+    "Utad_Web": "Web project with HTML and CSS.",
 }
 
 START, END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
@@ -53,7 +53,7 @@ def fetch_repos():
 
 
 def render(repos):
-    rows = ["| Proyecto | Descripción | Lenguaje | Actualizado |", "|---|---|---|---|"]
+    rows = ["| Project | Description | Language | Updated |", "|---|---|---|---|"]
     for r in repos:
         desc = (r.get("description") or FALLBACK.get(r["name"], "")).replace("|", "\\|")
         rows.append("| [**%s**](%s) | %s | `%s` | %s |" % (
