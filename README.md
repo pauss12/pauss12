@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2dd4bf&height=200&section=header&text=Paula%20M%C3%A9ndez&fontSize=56&fontColor=e6edf3&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Cybersecurity%20%C2%B7%2042%20Telef%C3%B3nica&descSize=18&descAlignY=58" alt="Paula Méndez" width="100%" />
 
 <a href="https://github.com/pauss12">
-  <img src="./assets/typing.svg" alt="Ingeniera de Software · Ciberseguridad · 42 Telefónica" />
+  <img src="./assets/typing-v2.svg" alt="Ingeniera de Software · Ciberseguridad · 42 Telefónica" />
 </a>
 
 <p>
