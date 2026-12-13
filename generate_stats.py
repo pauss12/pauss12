@@ -16,14 +16,15 @@ from xml.sax.saxutils import escape
 
 USER = "pauss12"
 OUT = "assets"
-FEATURED = ["42_WEBSERVER", "Inception", "Minishell", "CUB3D"]
+FEATURED = ["42_trascendence", "42_WEBSERVER", "42_Inception", "Minishell"]
 # Nombre bonito y descripción para las tarjetas (si no, se usa la del repo).
-TITLES = {"42_WEBSERVER": "Webserv", "CUB3D": "Cub3D"}
+TITLES = {"42_trascendence": "Transcendence", "42_WEBSERVER": "Webserv", "42_CUB3D": "Cub3D", "42_Inception": "Inception"}
 DESCRIPTIONS = {
+    "42_trascendence": "Battleship online en equipo: 1v1 en tiempo real, rival con IA, 2FA, Django, TypeScript y Docker.",
     "42_WEBSERVER": "Servidor HTTP/1.1 desde cero en C++98: I/O no bloqueante, CGI y configuración estilo NGINX.",
-    "Inception": "Infraestructura con Docker Compose: NGINX con TLS, WordPress y MariaDB en contenedores propios.",
+    "42_Inception": "Infraestructura con Docker Compose: NGINX con TLS, WordPress y MariaDB en contenedores propios.",
     "Minishell": "Shell propia tipo bash: parser, pipes, redirecciones, heredoc, variables de entorno y señales.",
-    "CUB3D": "Motor 3D por raycasting al estilo de los primeros shooters en primera persona, con MiniLibX.",
+    "42_CUB3D": "Motor 3D por raycasting al estilo de los primeros shooters en primera persona, con MiniLibX.",
 }
 IGNORE_LANGS = {"Makefile"}
 # Repos que no cuentan para los lenguajes (p. ej. con librerías/venv subidos).

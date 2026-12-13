@@ -20,12 +20,13 @@ SKIP = {USER, "descarga"}  # repos que no quieres que salgan
 
 # Descripción por defecto para repos que no tienen una en GitHub.
 FALLBACK = {
-    "Inception": "Infraestructura con Docker Compose: NGINX + TLS, WordPress y MariaDB en contenedores propios.",
+    "42_trascendence": "Battleship online (ft_transcendence): 1v1 en tiempo real e IA, con Django, TypeScript y Docker.",
+    "42_Inception": "Infraestructura con Docker Compose: NGINX + TLS, WordPress y MariaDB en contenedores propios.",
     "42_WEBSERVER": "Servidor HTTP/1.1 en C++98 con I/O no bloqueante, CGI y configuración estilo NGINX.",
     "42_CPP": "Módulos de C++: POO, herencia, polimorfismo, templates y STL.",
     "42_PHILOSOPHERS": "El problema de los filósofos con threads, mutex y sincronización.",
-    "NetPractice": "Ejercicios de redes: direccionamiento IP, subnetting y tablas de enrutamiento.",
-    "CUB3D": "Motor de raycasting 3D al estilo de los primeros shooters, en C con MiniLibX.",
+    "42_NetPractice": "Ejercicios de redes: direccionamiento IP, subnetting y tablas de enrutamiento.",
+    "42_CUB3D": "Motor de raycasting 3D al estilo de los primeros shooters, en C con MiniLibX.",
     "EXAM_RANK04": "Preparación del examen de rango 04 de 42.",
     "Minishell": "Shell propia en C: parser, pipes, redirecciones, variables de entorno y señales.",
     "42_PIPEX": "Reproducción de las pipes de la shell con fork, pipe y dup2.",
